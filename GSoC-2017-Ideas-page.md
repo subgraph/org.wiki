@@ -8,9 +8,8 @@
 
 ## UI for sandbox configuration
 
-* It would be great to have a UI for displaying and (possibly) editing application sandbox configuration parameters.
+* It would be great to have a UI for displaying and editing application sandbox configuration parameters.
 
 ## Supporting devices in sandboxes
 
-* Dynamic support for certain USB peripherals in application sandboxes might be a worthwhile project for a GSoC student. Project would cover using udev and/or listening for uevent events, dynamically bind mounting 'subscribed to' device nodes into sandbox environments.
-
+* Dynamic support for certain USB peripherals in application sandboxes might be a worthwhile project for a GSoC student. Project would cover adding support for cgroups to OZ; using udev and/or listening for uevent events, dynamically bind mounting 'subscribed to' device nodes into sandbox environments.
