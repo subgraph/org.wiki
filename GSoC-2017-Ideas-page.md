@@ -4,7 +4,7 @@
 
 * The application firewall needs to support UDP as we transition to supporting non-Tor Subgraph OS
 
-* More intelligent about interpreters and JVM when applying policy. Should be able to enforce two different policies for two different Python scripts, rather than just for the python process.
+* Firewall seeking of executables could be more intelligent. Paths are currently parsed for certain interpreters, but a better mechanism could be put in place. Ex: Allowing selecting the parent process in some cases may prove to be useful.
 
 ## UI for sandbox configuration
 
