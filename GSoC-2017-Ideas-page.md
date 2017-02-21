@@ -13,3 +13,7 @@
 ## Supporting devices in sandboxes
 
 * Dynamic support for certain USB peripherals in application sandboxes might be a worthwhile project for a GSoC student. Project would cover adding support for cgroups to OZ; using udev and/or listening for uevent events, dynamically bind mounting 'subscribed to' device nodes into sandbox environments.
+
+## Porting to ARM
+
+* Seccomp needs porting to ARM platforms.
