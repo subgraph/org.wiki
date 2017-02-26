@@ -14,6 +14,10 @@
 
 * Dynamic support for certain USB peripherals in application sandboxes might be a worthwhile project for a GSoC student. Project would cover adding support for cgroups to OZ; using udev and/or listening for uevent events, dynamically bind mounting 'subscribed to' device nodes into sandbox environments.
 
+## And related: defend against malicious USB devices
+
+See https://github.com/subgraph/subgraph-os-issues/issues/76.
+
 ## Porting to ARM
 
 * Seccomp needs porting to ARM platforms.
